@@ -1,6 +1,6 @@
 cask "burnrate" do
-  version "1.3.0"
-  sha256 "02731c602524cc3324cb26dc0f00cc4b6755967e01e678f298f6197d76b529b3"
+  version "1.4.0"
+  sha256 "8c43e59b883c6855536e132f3ac4b3de8b0f8b69344cdce96b24182aff0f51be"
 
   url "https://github.com/oleksii-stepanenko/burnrate/releases/download/v#{version}/Burnrate.dmg"
   name "Burnrate"
@@ -46,7 +46,8 @@ cask "burnrate" do
     folder and Zed's agent threads (read-only), and reuses their stored logins read-only (Claude Code's Keychain
     token; omp/pi's GitHub Copilot and OpenRouter credentials) to show plan
     limits. Nothing leaves your Mac except those limit requests to Anthropic,
-    GitHub and OpenRouter. Its history lives in
+    GitHub and OpenRouter, and a daily download of OpenRouter's public price
+    list (no key sent). Its history lives in
     ~/Library/Application Support/Burnrate (removed by `brew uninstall --zap`).
   EOS
 end

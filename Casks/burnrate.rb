@@ -1,6 +1,6 @@
 cask "burnrate" do
-  version "1.2.0"
-  sha256 "d67f1be06cec7f02daec02ad02dadaddb65423331a5587df4c2f4adc9d1ce9d9"
+  version "1.3.0"
+  sha256 "02731c602524cc3324cb26dc0f00cc4b6755967e01e678f298f6197d76b529b3"
 
   url "https://github.com/oleksii-stepanenko/burnrate/releases/download/v#{version}/Burnrate.dmg"
   name "Burnrate"
